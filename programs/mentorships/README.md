@@ -61,6 +61,6 @@ The Open Mainframe Mentorship program follows the [Open Mainframe Project Code o
 
 ## FAQ
 
-Mentorship FAQs can be found at [https://docs.linuxfoundation.org/lfx/mentorship/mentorship-faqs](https://docs.linuxfoundation.org/lfx/mentorship/mentorship-faqs)
+Mentorship FAQs can be found at [https://mentorship.linuxfoundation.org/docs/getting-started/faq](https://mentorship.linuxfoundation.org/docs/getting-started/faq)
 
 

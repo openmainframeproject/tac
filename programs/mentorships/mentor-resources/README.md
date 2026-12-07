@@ -12,6 +12,6 @@ nav_order: 3
 ## Useful Links
 
  * [Keep your LF account up-to-date](https://app.lfx.dev/)
- * [Mentor Responsibilities](https://docs.linuxfoundation.org/lfx/mentorship/mentors)
- * [Mentoring Best Practices](https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/mentoring-best-practices)
+ * [Mentor Responsibilities](https://mentorship.linuxfoundation.org/docs/mentors)
+ * [Standards of Excellence](https://mentorship.linuxfoundation.org/docs/getting-started/standards-of-excellence)
  * [LFX Mentorship Guide](https://docs.linuxfoundation.org/lfx/mentorship)

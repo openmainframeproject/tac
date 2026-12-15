@@ -47,7 +47,7 @@ See [{{ site.foundation_name }} Directed Fund Charter]({{ site.directed_fund_cha
 - TAC Public List: [{{ site.tac_mailing_list_email }}]({{ site.tac_mailing_list_url }})
 - TAC Private List: {{ site.tac_private_mailing_list_email }} (This list is ONLY for sensitive topics)
 - {{ site.project_types | map: 'singular' |  array_to_sentence_string }}
- Leads: technical-project-leads@lists.aswf.io
+ Leads: {{ site.leads_mailing_list_email }}
 
 ### Slack Channel
 
